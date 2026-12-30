@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-type: dataset
+type: software
 message: Please cite the published work in preferred-citation.
-title: earthquakeTwitter — case study materials
+title: earthquakeTwitter — address filtering and ranking
 authors:
 - given-names: Abdulkadir
   family-names: Şeker
@@ -28,4 +28,4 @@ keywords:
 - geospatial-analysis
 - twitter
 - address-verification
-repository: https://github.com/kadirseker00/earthquakeTwitter
+repository-code: https://github.com/kadirseker00/earthquakeTwitter

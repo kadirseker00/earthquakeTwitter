@@ -6,7 +6,11 @@ The study extracted addresses from tweets posted in the first 24 hours and compa
 
 ## Repository contents
 
-The `mrkz*.JPG` files are image materials associated with the case study. The `createDataset` file is empty. The article describes the address extraction and image verification procedure. This repository does not include an executable analysis pipeline.
+[rank_reports.py](rank_reports.py) applies the regular expression from Equation 1 and sorts matching posts by retweet count. The study started with 46,011 posts from 27,260 accounts. The filter returned 20,249 candidates. A match is a possible address, not evidence that a building collapsed.
+
+With Python 3.12 and pandas 2.2.3 installed, run `python rank_reports.py path/to/posts.json`. Supply a local JSON array with a text field `text`, a numeric field `retweets` and optionally `username`. The command prints counts only. The function `rank_reports` returns the sorted rows in memory; take the first 100 for the study’s sampling step.
+
+This code covers filtering and ranking. The researchers checked locations and aerial images separately. The repository includes earlier case study images. The underlying social media posts are not distributed here.
 
 ## Cite the study
 
